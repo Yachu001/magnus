@@ -16,8 +16,11 @@ import Footer from "@/components/layout/Footer";
 import BenefitsCarouselSection from "@/components/home/BenefitsCarouselSection";
 import AdmissionProcessSection from "@/components/home/AdmissionProcessSection";
 import HomeContactSection from "@/components/home/HomeContactSection";
-import { Contact } from "lucide-react";
+import { Combine, Contact } from "lucide-react";
 import ContactSection from "@/components/home/ContactSection";
+import FloatingPhoneShowcase from "@/components/home/FloatingPhoneShowcase";
+import HomeHero from "@/components/home/HomeHero";
+import ZoomShowcase from "@/components/home/ZoomShowcase";
 
 export const metadata: Metadata = {
   title:
@@ -36,14 +39,20 @@ export default function Home() {
 
       <main id="main-content" className="-mt-16">
         {/* Hero section (HeroSection_2.tsx) */}
-        <HeroSection />
+        {/* <FloatingPhoneShowcase /> */}
+        <HomeHero />
+        {/* <CombinedZoomStage /> */}
+
+        
+        
+        {/* <HeroSection />  */}
 
         {/* About / Why Magnus */}
         {/* <AboutOverviewSection /> */}
-        <AboutSection />
+        {/* <AboutSection /> */}
         
         {/* <CourseSection /> */}
-        <CourseSection1 />
+        {/* <CourseSection1 /> */}
         <StatsBarSection />
         <TeamSection />
         <AdmissionProcessSection />
