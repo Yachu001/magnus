@@ -5,6 +5,8 @@ import OverviewSection from "@/components/about/OverviewSection";
 import InfraSection from "@/components/about/InfraSection";
 import AchievementsSection from "@/components/about/AchievementsSection";
 import TeamSection from "@/components/about/TeamSection";
+import AboutContactCta from "@/components/about/AboutContactCta";
+import AboutHero from "@/components/about/AboutHero";
 
 export const metadata: Metadata = {
   title: "About Us | Magnus Institute of Technology",
@@ -18,11 +20,13 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <div id="about-page">
-      <Hero />
+      <AboutHero />
+      {/* <Hero /> */}
       <OverviewSection />
       <InfraSection />
       <AchievementsSection />
       <TeamSection />
+      <AboutContactCta />
     </div>
   );
 }

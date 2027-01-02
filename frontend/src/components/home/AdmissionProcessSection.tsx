@@ -179,7 +179,7 @@ export default function AdmissionProcessSection() {
       id="admission-process"
       aria-labelledby="adm-title"
       data-seen={seen}
-      className="adm relative isolate flex flex-col justify-center overflow-hidden bg-[#010536] px-4 py-12 text-white sm:px-6 lg:h-[100svh] lg:min-h-[640px] lg:max-h-[960px] lg:px-8 lg:py-6"
+      className="adm relative isolate flex flex-col justify-center overflow-hidden bg-[#010536] px-6 py-20 text-white sm:px-10 sm:py-24 lg:px-16 lg:py-32"
     >
       {/* Ambient dark-navy & cyan studio lighting */}
       <div
@@ -195,7 +195,7 @@ export default function AdmissionProcessSection() {
         className="pointer-events-none absolute inset-0 -z-10 opacity-30 [background-image:radial-gradient(rgba(38,171,226,0.32)_1px,transparent_1px)] [background-size:28px_28px] [mask-image:radial-gradient(ellipse_at_center,black,transparent_76%)]"
       />
 
-      <div className="mx-auto flex w-full max-w-[1280px] flex-col gap-5 lg:h-full lg:justify-between lg:gap-4">
+      <div className="mx-auto flex w-full max-w-[1080px] flex-col gap-6 lg:gap-8">
         {/* Header */}
         <header className="adm-in flex flex-wrap items-end justify-between gap-4">
           <div className="min-w-0">
@@ -284,7 +284,7 @@ export default function AdmissionProcessSection() {
         </div>
 
         {/* Spotlight Stage */}
-        <div className="adm-in min-h-0 flex-1" style={rise(200)}>
+        <div className="adm-in" style={rise(200)}>
           <div
             onPointerMove={trackPointer}
             onPointerLeave={resetStageTilt}
